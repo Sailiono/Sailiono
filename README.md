@@ -14,7 +14,7 @@ I build systems from hardware bring-up to application software, algorithms, and 
 
 | Capability | Public proof |
 | --- | --- |
-| STM32 and flight-control engineering | [Aerakia Flight Stack](https://github.com/Sailiono/aerakia-flight-stack): drivers, RTOS, application integration, estimation algorithms, HIL, SIL, replay, and digital twin |
+| Flight-estimation algorithms and validation | [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms): portable C99 attitude and navigation estimators (standard/robust Mahony, 15-error-state ESKF), reproducible PC validation, EuRoC and PX4 ULog replay (full STM32H743 flight stack kept private) |
 | Hardware-system development | [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station): isolated power, STM32 + GNSS, dual RS-422, firmware, diagnostics, and bench verification |
 | AI-assisted engineering workflow | [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow): repeatable build → flash → test → diagnose → evidence → handoff, proven on real STM32 hardware through dpiny |
 | Linux and industrial product systems | [Splicia Vision Platform](https://github.com/Sailiono/splicia-vision-platform): completed Linux camera/platform bring-up and diagnostics, plus a clearly marked Phase2 UI and modular architecture concept |
@@ -22,9 +22,9 @@ I build systems from hardware bring-up to application software, algorithms, and 
 
 ## Featured work
 
-### [Aerakia Flight Stack](https://github.com/Sailiono/aerakia-flight-stack)
+### [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms)
 
-A sanitized flight-control engineering portfolio showing the full stack on STM32H743: low-level peripherals and sensors, FreeRTOS services, application data flow, attitude-estimation research, HIL/SIL, digital-twin tools, and evidence-backed debugging.
+Portable, zero-heap C99 flight-estimation algorithms (standard/robust Mahony and 15-error-state ESKF) paired with a reproducible PC validation platform, regression gates, EuRoC MH_01_easy evaluation, and sanitized PX4 ULog replay. The board-level STM32H743 flight stack (drivers, RTOS, and hardware HIL) is maintained privately.
 
 ### [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station) × [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow)
 
