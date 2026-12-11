@@ -1,60 +1,53 @@
-# Hi, I'm Clark Cui
+# Hi, I'm Clark Cui (崔云龙)
 
-Embedded and industrial systems engineer based in Hefei, Anhui, China.
+eVTOL flight control hardware/firmware & airworthiness systems engineer based in Hefei, China.
 
-I build systems from hardware bring-up to application software, algorithms, and verification.
+- Website / 个人主页: [cuiyl.com](https://cuiyl.com)
+- Email / 邮箱: [hi@cuiyl.com](mailto:hi@cuiyl.com)
 
-[Portfolio / 个人作品集](https://sailiono.github.io)
+目前从事载人 eVTOL 飞控嵌入式软硬件开发与型号适航系统工程，涉及多旋翼与全倾转旋翼两类构型，日常负责自研机载及配套硬件的需求分解、硬件方案、底层固件开发与适航符合性对接。相比单纯“把功能做出来”，更重视通过 HIL、SIL、测量、回放和自动化测试验证可靠性。
 
-[Email / 邮箱](mailto:clarkcui2you@gmail.com): clarkcui2you@gmail.com
+## Engineering focus & public proof
 
-我目前在安徽合肥，工作覆盖硬件、STM32/Linux 底层、应用架构、算法、测试平台与工程交付。相比单纯的“功能做出来”，本人更重视通过 HIL、SIL、测量、回放和自动化测试证明其可靠性。
-
-## Engineering profile
-
-| Capability | Public proof |
+| Focus | Public proof |
 | --- | --- |
-| Flight-estimation algorithms and validation | [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms): portable C99 attitude and navigation estimators (standard/robust Mahony, 15-error-state ESKF), reproducible PC validation, EuRoC and PX4 ULog replay (full STM32H743 flight stack kept private) |
-| Hardware-system development | [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station): isolated power, STM32 + GNSS, dual RS-422, firmware, diagnostics, and bench verification |
-| AI-assisted engineering workflow | [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow): repeatable build → flash → test → diagnose → evidence → handoff, proven on real STM32 hardware through dpiny |
-| Linux and industrial product systems | [Splicia Vision Platform](https://github.com/Sailiono/splicia-vision-platform): completed Linux camera/platform bring-up and diagnostics, plus a clearly marked Phase2 UI and modular architecture concept |
-| Open hardware and protocol validation | [SBUS-RS422 Bridge](https://github.com/Sailiono/sbus-rs422-bridge): isolated transparent hardware bridge, browser analyzer, logic-capture analysis, and input/output consistency testing |
+| Flight-estimation algorithms & SIL replay | [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms): portable zero-heap C99 attitude and navigation estimators (standard/robust Mahony, 15-error-state ESKF) with deterministic PC validation and EuRoC / PX4 ULog replay |
+| Embedded automation & AI-assisted workflow | [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow): repeatable STM32 build → flash → bench test → diagnose → evidence → handoff loop |
+| Cross-stack system architecture | [Domikia](https://github.com/Sailiono/domikia): contract-first self-hosted smart energy & mobility gateway pairing a Go BFF with native iOS and HarmonyOS clients |
+| Hardware-to-firmware & bench verification | [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station): STM32F407 + UM982 GNSS base station with isolated power, dual RS-422, diagnostics, and automated bench tests |
+| Open hardware & protocol diagnostics | [SBUS-RS422 Bridge](https://github.com/Sailiono/sbus-rs422-bridge): isolated transparent hardware bridge paired with a browser-based signal analyzer |
 
-## Featured work
+## Featured projects
 
 ### [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms)
 
-Portable, zero-heap C99 flight-estimation algorithms (standard/robust Mahony and 15-error-state ESKF) paired with a reproducible PC validation platform, regression gates, EuRoC MH_01_easy evaluation, and sanitized PX4 ULog replay. The board-level STM32H743 flight stack (drivers, RTOS, and hardware HIL) is maintained privately.
+Portable, zero-heap C99 flight-estimation algorithms (standard/robust Mahony and 15-error-state ESKF) with a reproducible PC validation platform, regression gates, EuRoC MH_01_easy evaluation, and sanitized PX4 ULog replay.
 
-### [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station) × [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow)
+### [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow)
 
-Two views of one engineering result. dpiny demonstrates the hardware and firmware system; Liakia extracts the reusable AI-assisted delivery workflow used to build, flash, test, diagnose, document, and hand off that real system.
+An engineering workflow applying scripting and AI-assisted tooling to real STM32 hardware—connecting build, flash, bench measurement, failure triage, and reproducible evidence handoff.
 
-### [Splicia Vision Platform](https://github.com/Sailiono/splicia-vision-platform)
+### [Domikia](https://github.com/Sailiono/domikia)
 
-A privacy-safe, in-progress case study. Completed work covers embedded-Linux camera/platform bring-up, IMX296 topology and RAW-output diagnostics, and migration investigation. The published Phase2 UI and modular architecture are original design concepts; vision algorithms, motion control, closed-loop performance, and production UI are not claimed as completed.
+A cross-platform side project built around open JSON contracts: Go BFF backend + native iOS and HarmonyOS clients unifying vehicles, EV chargers, and home energy devices.
 
-### [SBUS-RS422 Bridge](https://github.com/Sailiono/sbus-rs422-bridge)
+### [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station)
 
-An open-source hardware-and-software project that turns a small protocol bridge into a complete verification story: schematic, isolation, selectable polarity, live decoding, generic waveform import, consistency analysis, and a planned hardware-versus-MCU benchmark.
+End-to-end hardware and firmware portfolio project built on STM32F407 + UM982 with isolated power, dual RS-422 output, USB diagnostics, and automated bench verification.
 
 ## Technology range
 
 ```text
-hardware / schematic / interfaces
-STM32 / C / C++ / FreeRTOS / DMA / USB / Ethernet
-Linux / camera pipelines / OpenCV / Python
-serial protocols / GNSS / RTCM / SBUS / RS-422
-HIL / SIL / digital twin / replay / automated evidence
-JavaScript / TypeScript / Shell / PowerShell / engineering automation
+flight control & airworthiness : triplex redundancy / TC traceability / ICD / Mahony & ESKF
+embedded hardware & firmware   : schematic review / STM32 / C / C99 / FreeRTOS / Linux / RS-422 / CAN / GNSS
+verification & automation      : HIL / SIL / ULog replay / Python / CI gates / AI-assisted workflows
+cross-stack prototyping        : Go / TypeScript / Astro / iOS / HarmonyOS
 ```
 
 ## How I work
 
 ```text
-understand → build → measure → diagnose → verify → document → share
+understand → build → measure → diagnose → verify → document
 ```
 
-I use AI to increase engineering throughput, while keeping hardware measurements, reproducible tests, source review, and human judgment as the acceptance boundary.
-
-Most projects are active engineering work. Safety-critical use always requires independent review and validation for the intended environment.
+I use scripting and AI-assisted workflows to speed up engineering iteration and cross-stack learning, while keeping hardware measurements, reproducible tests, and human review as the acceptance boundary.
