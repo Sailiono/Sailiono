@@ -14,6 +14,7 @@ eVTOL flight control hardware/firmware & airworthiness systems engineer based in
 | Flight-estimation algorithms & SIL replay | [Aerakia Flight Algorithms](https://github.com/Sailiono/aerakia-flight-algorithms): portable zero-heap C99 attitude and navigation estimators (standard/robust Mahony, 15-error-state ESKF) with deterministic PC validation and EuRoC / PX4 ULog replay |
 | Embedded automation & AI-assisted workflow | [Liakia](https://github.com/Sailiono/liakia-ai-embedded-workflow): repeatable STM32 build → flash → bench test → diagnose → evidence → handoff loop |
 | Cross-stack system architecture | [Domikia](https://github.com/Sailiono/domikia): contract-first self-hosted smart energy & mobility gateway pairing a Go BFF with native iOS and HarmonyOS clients |
+| 4-layer hardware design & DRC audit | [Halokia](https://github.com/Sailiono/halokia-stm32-4l-hw): 10-sheet hierarchical KiCad 10 STM32 controller schematic with quantified 4-layer decoupling remediation (R1–R4) and negative-control DRC evidence |
 | Hardware-to-firmware & bench verification | [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station): STM32F407 + UM982 GNSS base station with isolated power, dual RS-422, diagnostics, and automated bench tests |
 | Open hardware & protocol diagnostics | [SBUS-RS422 Bridge](https://github.com/Sailiono/sbus-rs422-bridge): isolated transparent hardware bridge paired with a browser-based signal analyzer |
 
@@ -31,16 +32,16 @@ An engineering workflow applying scripting and AI-assisted tooling to real STM32
 
 A cross-platform side project built around open JSON contracts: Go BFF backend + native iOS and HarmonyOS clients unifying vehicles, EV chargers, and home energy devices.
 
-### [dpiny RTK Base Station](https://github.com/Sailiono/dpiny-rtk-base-station)
+### [Halokia](https://github.com/Sailiono/halokia-stm32-4l-hw)
 
-End-to-end hardware and firmware portfolio project built on STM32F407 + UM982 with isolated power, dual RS-422 output, USB diagnostics, and automated bench verification.
+A 10-sheet hierarchical KiCad 10 STM32 controller schematic reference (CAN, RS-485, INA180/OPA4197 current sensing, MOSFET power outputs) paired with quantified 4-layer decoupling path compression (R1–R4), custom `.kicad_dru` keepout rules, and negative-control DRC verification logs.
 
 ## Technology range
 
 ```text
 flight control & airworthiness : triplex redundancy / TC traceability / ICD / Mahony & ESKF
-embedded hardware & firmware   : schematic review / STM32 / C / C99 / FreeRTOS / Linux / RS-422 / CAN / GNSS
-verification & automation      : HIL / SIL / ULog replay / Python / CI gates / AI-assisted workflows
+embedded hardware & firmware   : KiCad / 4-layer PCB / STM32 / C99 / FreeRTOS / Linux / RS-422 / CAN / GNSS
+verification & automation      : HIL / SIL / ULog replay / DRC audit / Python / CI gates / AI-assisted workflows
 cross-stack prototyping        : Go / TypeScript / Astro / iOS / HarmonyOS
 ```
 
