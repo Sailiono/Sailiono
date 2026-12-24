@@ -3,7 +3,6 @@
 eVTOL flight control hardware/firmware & airworthiness systems engineer based in Hefei, China.
 
 - Website / 个人主页: [cuiyl.com](https://cuiyl.com)
-- Email / 邮箱: [hi@cuiyl.com](mailto:hi@cuiyl.com)
 
 目前从事载人 eVTOL 飞控嵌入式软硬件开发与型号适航系统工程，涉及多旋翼与全倾转旋翼两类构型，日常负责自研机载及配套硬件的需求分解、硬件方案、底层固件开发与适航符合性对接。相比单纯“把功能做出来”，更重视通过 HIL、SIL、测量、回放和自动化测试验证可靠性。
 
